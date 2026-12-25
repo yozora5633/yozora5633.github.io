@@ -1,0 +1,35 @@
+/* DB Viewer と共通の公開ページ書式 */
+:root{color-scheme:light dark}
+*{box-sizing:border-box}
+body{margin:0 auto;padding:2rem 1.25rem 4rem;font-family:"Hiragino Sans","Hiragino Kaku Gothic ProN",-apple-system,BlinkMacSystemFont,"Yu Gothic",sans-serif;line-height:1.9;max-width:44rem;background:#fff;color:#1a1a1a}
+@media(prefers-color-scheme:dark){body{background:#141414;color:#e8e8e8}}
+h1{font-size:clamp(1.2rem,5.6vw,1.6rem);word-break:keep-all;overflow-wrap:anywhere;text-wrap:balance;line-height:1.4;margin:0 0 .5rem;padding-bottom:.75rem;border-bottom:2px solid currentColor}
+h2{font-size:1.15rem;margin:2.5rem 0 .75rem;padding-bottom:.4rem;border-bottom:1px solid rgba(128,128,128,.35)}
+p{margin:.9rem 0;overflow-wrap:anywhere}
+.para{margin:.9rem 0 .9rem 1.7rem;text-indent:-1.7rem}
+.item{margin:.7rem 0 .7rem 2.8rem;text-indent:-1.4rem}
+.date{opacity:.7;font-size:.9rem}
+.note{opacity:.75;font-size:.92rem;border-left:3px solid rgba(128,128,128,.4);padding-left:.9rem;margin:1rem 0}
+ul{padding-left:1.4rem}
+li{margin:.6rem 0}
+a{color:inherit;overflow-wrap:anywhere}
+hr{border:0;border-top:1px solid rgba(128,128,128,.3);margin:2.5rem 0}
+footer{margin-top:3rem;padding-top:1rem;border-top:1px solid rgba(128,128,128,.3);opacity:.7;font-size:.88rem}
+nav{display:flex;gap:.65rem;align-items:center;flex-wrap:wrap;margin-bottom:1.75rem;font-size:.95rem}
+nav a{display:inline-flex;align-items:center;min-height:44px;padding:.25rem;text-underline-offset:.2em}
+a:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+.guide-links {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,8.75rem),1fr));gap:.5rem;margin:1.25rem 0}
+.guide-links a {display:flex;align-items:center;min-height:44px;padding:.5rem .75rem;border:1px solid rgba(60,100,160,.32);border-radius:.6rem;font-weight:600;line-height:1.35;text-decoration:none;color:#205b92;background:#eff6fc}
+.guide-links a:hover,.guide-links a:active{background:#deedfa}
+ol{padding-left:1.65rem}
+ol li{padding-left:.25rem;overflow-wrap:anywhere}
+ol li::marker{font-weight:600;color:#205b92}
+code{font-size:.95em;overflow-wrap:anywhere;background:rgba(128,128,128,.12);padding:.12em .3em;border-radius:.25em}
+h2[id]{scroll-margin-top:1rem}
+.article h2:first-child{margin-top:0;font-size:1.3rem;line-height:1.55}
+@media(prefers-color-scheme:dark){.guide-links a{color:#b3dbff;background:#1b2a39;border-color:#435669}.guide-links a:hover,.guide-links a:active{background:#273f56}ol li::marker{color:#b3dbff}}
+.summary-heading{margin:1.25rem 0 .45rem;font-size:1.2rem;line-height:1.45}
+.summary-lead{margin:.5rem 0 1rem;padding:.85rem 1rem;border-inline-start:4px solid #3f77a5;background:#eff6fc;border-radius:.25rem}
+.summary-points{margin:0 0 1.8rem}
+.summary-points li{margin:.8rem 0}
+@media(prefers-color-scheme:dark){.summary-lead{border-color:#7faede;background:#1b2a39}}
